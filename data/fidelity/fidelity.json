@@ -1,68 +1,68 @@
 {
  "period": [
   "2026-09-12",
-  "2026-11-27"
+  "2026-11-28"
  ],
- "live_trades": 1155,
- "live_days": 77,
+ "live_trades": 1166,
+ "live_days": 78,
  "vs_paper_twin": {
-  "live_trades_also_taken_by_twin": 0.9749,
+  "live_trades_also_taken_by_twin": 0.9751,
   "same_side": 1.0,
   "same_outcome": 1.0,
-  "same_exit_reason": 0.9716,
-  "n_paired": 1126
+  "same_exit_reason": 0.971,
+  "n_paired": 1137
  },
  "vs_backtest": {
-  "live_trades_with_backtest_signal": 0.9818,
+  "live_trades_with_backtest_signal": 0.982,
   "same_side": 1.0,
   "entry_time_diff_s_median": 6.83,
   "entry_time_within_5s": 0.0,
-  "price_diff_c_mean": 2.66,
+  "price_diff_c_mean": 2.65,
   "price_diff_c_median": 1.0,
-  "price_within_1c": 0.4735,
-  "same_outcome_settled": 0.985,
-  "n_settled": 1133,
-  "n_matched": 1134
+  "price_within_1c": 0.4725,
+  "same_outcome_settled": 0.9851,
+  "n_settled": 1144,
+  "n_matched": 1145
  },
  "execution": {
-  "n_with_fills": 1008,
-  "entry_slippage_c_mean": 0.01,
+  "n_with_fills": 1001,
+  "entry_slippage_c_mean": 0.0,
   "entry_slippage_c_median": 0.0,
-  "entry_slippage_within_1c": 0.8095,
-  "journal_fee_c_per_ct": 1.71,
-  "kalshi_fee_c_per_ct": 1.15
+  "entry_slippage_within_1c": 0.8152,
+  "journal_fee_c_per_ct": 1.72,
+  "kalshi_fee_c_per_ct": 1.16
  },
  "cents_per_contract_same_trades": {
   "backtest (recorded quotes, live exits)": {
-   "n": 1134,
-   "c_per_ct": 2.77,
+   "n": 1145,
+   "c_per_ct": 2.73,
    "ci95": [
-    1.2,
+    1.18,
     4.29
    ]
   },
   "paper twin (live code, paper fills)": {
-   "n": 1126,
-   "c_per_ct": 0.41,
+   "n": 1137,
+   "c_per_ct": 0.38,
    "ci95": [
     -1.18,
-    1.99
+    1.92
    ]
   },
   "live journal (quoted prices)": {
-   "n": 1134,
-   "c_per_ct": 0.34,
+   "n": 1145,
+   "c_per_ct": 0.3,
    "ci95": [
-    -1.29,
-    1.93
+    -1.25,
+    1.84
    ]
   },
   "live real (Kalshi fills and fees)": {
-   "n": 987,
-   "c_per_ct": 0.64,
+   "n": 980,
+   "c_per_ct": 0.54,
    "ci95": [
-    -1.16,
-    2.44
+    -1.28,
+    2.34
    ]
   }
  }
