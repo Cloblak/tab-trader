@@ -1,10 +1,10 @@
 {
  "first_week": "2026-05-11",
- "last_signal": "2026-11-30",
+ "last_signal": "2026-12-01",
  "context_weeks": 12,
  "weeks": 30,
- "signals": 4280,
- "live_trades": 968,
+ "signals": 4314,
+ "live_trades": 966,
  "rule": "trade iff 100*p - entry - fee > 0; flat 15% or half-Kelly capped at 15%",
  "fits": [
   {
@@ -12,63 +12,63 @@
    "model": "TabPFN-3.5",
    "n_context": 720,
    "n_test": 194,
-   "seconds": 68.1
+   "seconds": 28.8
   },
   {
    "week": "2026-05-11",
    "model": "Logistic regression",
    "n_context": 720,
    "n_test": 194,
-   "seconds": 0.3
+   "seconds": 0.0
   },
   {
    "week": "2026-05-11",
    "model": "LightGBM",
    "n_context": 720,
    "n_test": 194,
-   "seconds": 1.6
+   "seconds": 0.5
   },
   {
    "week": "2026-05-18",
    "model": "TabPFN-3.5",
    "n_context": 914,
    "n_test": 173,
-   "seconds": 55.4
+   "seconds": 29.5
   },
   {
    "week": "2026-05-18",
    "model": "Logistic regression",
    "n_context": 914,
    "n_test": 173,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "week": "2026-05-18",
    "model": "LightGBM",
    "n_context": 914,
    "n_test": 173,
-   "seconds": 0.3
-  },
-  {
-   "week": "2026-05-25",
-   "model": "TabPFN-3.5",
-   "n_context": 1088,
-   "n_test": 147,
-   "seconds": 77.5
-  },
-  {
-   "week": "2026-05-25",
-   "model": "Logistic regression",
-   "n_context": 1088,
-   "n_test": 147,
    "seconds": 0.4
   },
   {
    "week": "2026-05-25",
+   "model": "TabPFN-3.5",
+   "n_context": 1088,
+   "n_test": 147,
+   "seconds": 45.0
+  },
+  {
+   "week": "2026-05-25",
+   "model": "Logistic regression",
+   "n_context": 1088,
+   "n_test": 147,
+   "seconds": 0.0
+  },
+  {
+   "week": "2026-05-25",
    "model": "LightGBM",
    "n_context": 1088,
    "n_test": 147,
-   "seconds": 38.0
+   "seconds": 0.5
   },
   {
    "week": "2026-06-01",
@@ -82,21 +82,21 @@
    "model": "Logistic regression",
    "n_context": 1234,
    "n_test": 263,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "week": "2026-06-01",
    "model": "LightGBM",
    "n_context": 1234,
    "n_test": 263,
-   "seconds": 0.4
+   "seconds": 0.2
   },
   {
    "week": "2026-06-08",
    "model": "TabPFN-3.5",
    "n_context": 1497,
    "n_test": 104,
-   "seconds": 44.3
+   "seconds": 34.2
   },
   {
    "week": "2026-06-08",
@@ -117,7 +117,7 @@
    "model": "TabPFN-3.5",
    "n_context": 1602,
    "n_test": 125,
-   "seconds": 46.0
+   "seconds": 45.4
   },
   {
    "week": "2026-06-15",
@@ -131,14 +131,14 @@
    "model": "LightGBM",
    "n_context": 1602,
    "n_test": 125,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "week": "2026-06-22",
    "model": "TabPFN-3.5",
    "n_context": 1727,
    "n_test": 121,
-   "seconds": 52.6
+   "seconds": 50.4
   },
   {
    "week": "2026-06-22",
@@ -159,7 +159,7 @@
    "model": "TabPFN-3.5",
    "n_context": 1847,
    "n_test": 109,
-   "seconds": 55.5
+   "seconds": 54.6
   },
   {
    "week": "2026-06-29",
@@ -180,7 +180,7 @@
    "model": "TabPFN-3.5",
    "n_context": 1956,
    "n_test": 89,
-   "seconds": 61.6
+   "seconds": 57.2
   },
   {
    "week": "2026-07-06",
@@ -201,7 +201,7 @@
    "model": "TabPFN-3.5",
    "n_context": 1867,
    "n_test": 64,
-   "seconds": 59.8
+   "seconds": 56.4
   },
   {
    "week": "2026-07-13",
@@ -215,56 +215,56 @@
    "model": "LightGBM",
    "n_context": 1867,
    "n_test": 64,
-   "seconds": 0.4
-  },
-  {
-   "week": "2026-07-20",
-   "model": "TabPFN-3.5",
-   "n_context": 1740,
-   "n_test": 82,
-   "seconds": 55.8
-  },
-  {
-   "week": "2026-07-20",
-   "model": "Logistic regression",
-   "n_context": 1740,
-   "n_test": 82,
-   "seconds": 0.0
-  },
-  {
-   "week": "2026-07-20",
-   "model": "LightGBM",
-   "n_context": 1740,
-   "n_test": 82,
-   "seconds": 0.4
-  },
-  {
-   "week": "2026-07-27",
-   "model": "TabPFN-3.5",
-   "n_context": 1652,
-   "n_test": 90,
-   "seconds": 49.5
-  },
-  {
-   "week": "2026-07-27",
-   "model": "Logistic regression",
-   "n_context": 1652,
-   "n_test": 90,
-   "seconds": 0.0
-  },
-  {
-   "week": "2026-07-27",
-   "model": "LightGBM",
-   "n_context": 1652,
-   "n_test": 90,
    "seconds": 0.3
+  },
+  {
+   "week": "2026-07-20",
+   "model": "TabPFN-3.5",
+   "n_context": 1740,
+   "n_test": 82,
+   "seconds": 52.3
+  },
+  {
+   "week": "2026-07-20",
+   "model": "Logistic regression",
+   "n_context": 1740,
+   "n_test": 82,
+   "seconds": 0.0
+  },
+  {
+   "week": "2026-07-20",
+   "model": "LightGBM",
+   "n_context": 1740,
+   "n_test": 82,
+   "seconds": 0.3
+  },
+  {
+   "week": "2026-07-27",
+   "model": "TabPFN-3.5",
+   "n_context": 1652,
+   "n_test": 90,
+   "seconds": 52.0
+  },
+  {
+   "week": "2026-07-27",
+   "model": "Logistic regression",
+   "n_context": 1652,
+   "n_test": 90,
+   "seconds": 0.0
+  },
+  {
+   "week": "2026-07-27",
+   "model": "LightGBM",
+   "n_context": 1652,
+   "n_test": 90,
+   "seconds": 0.4
   },
   {
    "week": "2026-08-03",
    "model": "TabPFN-3.5",
    "n_context": 1561,
    "n_test": 78,
-   "seconds": 48.2
+   "seconds": 46.7
   },
   {
    "week": "2026-08-03",
@@ -285,93 +285,93 @@
    "model": "TabPFN-3.5",
    "n_context": 1445,
    "n_test": 65,
-   "seconds": 42.6
-  },
-  {
-   "week": "2026-08-10",
-   "model": "Logistic regression",
-   "n_context": 1445,
-   "n_test": 65,
-   "seconds": 0.0
-  },
-  {
-   "week": "2026-08-10",
-   "model": "LightGBM",
-   "n_context": 1445,
-   "n_test": 65,
-   "seconds": 0.4
-  },
-  {
-   "week": "2026-08-17",
-   "model": "TabPFN-3.5",
-   "n_context": 1337,
-   "n_test": 108,
-   "seconds": 39.8
-  },
-  {
-   "week": "2026-08-17",
-   "model": "Logistic regression",
-   "n_context": 1337,
-   "n_test": 108,
-   "seconds": 0.1
-  },
-  {
-   "week": "2026-08-17",
-   "model": "LightGBM",
-   "n_context": 1337,
-   "n_test": 108,
-   "seconds": 0.3
-  },
-  {
-   "week": "2026-08-24",
-   "model": "TabPFN-3.5",
-   "n_context": 1298,
-   "n_test": 177,
-   "seconds": 43.2
-  },
-  {
-   "week": "2026-08-24",
-   "model": "Logistic regression",
-   "n_context": 1298,
-   "n_test": 177,
-   "seconds": 0.0
-  },
-  {
-   "week": "2026-08-24",
-   "model": "LightGBM",
-   "n_context": 1298,
-   "n_test": 177,
-   "seconds": 0.3
-  },
-  {
-   "week": "2026-08-31",
-   "model": "TabPFN-3.5",
-   "n_context": 1211,
-   "n_test": 179,
-   "seconds": 34.3
-  },
-  {
-   "week": "2026-08-31",
-   "model": "Logistic regression",
-   "n_context": 1211,
-   "n_test": 179,
-   "seconds": 0.0
-  },
-  {
-   "week": "2026-08-31",
-   "model": "LightGBM",
-   "n_context": 1211,
-   "n_test": 179,
-   "seconds": 0.3
-  },
-  {
-   "week": "2026-09-07",
-   "model": "TabPFN-3.5",
-   "n_context": 1287,
-   "n_test": 124,
    "seconds": 39.1
   },
   {
+   "week": "2026-08-10",
+   "model": "Logistic regression",
+   "n_context": 1445,
+   "n_test": 65,
+   "seconds": 0.0
+  },
+  {
+   "week": "2026-08-10",
+   "model": "LightGBM",
+   "n_context": 1445,
+   "n_test": 65,
+   "seconds": 0.3
+  },
+  {
+   "week": "2026-08-17",
+   "model": "TabPFN-3.5",
+   "n_context": 1337,
+   "n_test": 108,
+   "seconds": 36.4
+  },
+  {
+   "week": "2026-08-17",
+   "model": "Logistic regression",
+   "n_context": 1337,
+   "n_test": 108,
+   "seconds": 0.1
+  },
+  {
+   "week": "2026-08-17",
+   "model": "LightGBM",
+   "n_context": 1337,
+   "n_test": 108,
+   "seconds": 0.3
+  },
+  {
+   "week": "2026-08-24",
+   "model": "TabPFN-3.5",
+   "n_context": 1298,
+   "n_test": 177,
+   "seconds": 36.6
+  },
+  {
+   "week": "2026-08-24",
+   "model": "Logistic regression",
+   "n_context": 1298,
+   "n_test": 177,
+   "seconds": 0.0
+  },
+  {
+   "week": "2026-08-24",
+   "model": "LightGBM",
+   "n_context": 1298,
+   "n_test": 177,
+   "seconds": 0.3
+  },
+  {
+   "week": "2026-08-31",
+   "model": "TabPFN-3.5",
+   "n_context": 1211,
+   "n_test": 179,
+   "seconds": 38.7
+  },
+  {
+   "week": "2026-08-31",
+   "model": "Logistic regression",
+   "n_context": 1211,
+   "n_test": 179,
+   "seconds": 0.0
+  },
+  {
+   "week": "2026-08-31",
+   "model": "LightGBM",
+   "n_context": 1211,
+   "n_test": 179,
+   "seconds": 0.3
+  },
+  {
+   "week": "2026-09-07",
+   "model": "TabPFN-3.5",
+   "n_context": 1287,
+   "n_test": 124,
+   "seconds": 36.4
+  },
+  {
    "week": "2026-09-07",
    "model": "Logistic regression",
    "n_context": 1287,
@@ -390,7 +390,7 @@
    "model": "TabPFN-3.5",
    "n_context": 1286,
    "n_test": 196,
-   "seconds": 37.0
+   "seconds": 40.4
   },
   {
    "week": "2026-09-14",
@@ -411,7 +411,7 @@
    "model": "TabPFN-3.5",
    "n_context": 1361,
    "n_test": 169,
-   "seconds": 42.4
+   "seconds": 43.1
   },
   {
    "week": "2026-09-21",
@@ -432,7 +432,7 @@
    "model": "TabPFN-3.5",
    "n_context": 1420,
    "n_test": 185,
-   "seconds": 50.0
+   "seconds": 43.9
   },
   {
    "week": "2026-09-28",
@@ -446,195 +446,195 @@
    "model": "LightGBM",
    "n_context": 1420,
    "n_test": 185,
+   "seconds": 0.4
+  },
+  {
+   "week": "2026-10-05",
+   "model": "TabPFN-3.5",
+   "n_context": 1516,
+   "n_test": 156,
+   "seconds": 43.2
+  },
+  {
+   "week": "2026-10-05",
+   "model": "Logistic regression",
+   "n_context": 1516,
+   "n_test": 156,
+   "seconds": 0.0
+  },
+  {
+   "week": "2026-10-05",
+   "model": "LightGBM",
+   "n_context": 1516,
+   "n_test": 156,
+   "seconds": 0.3
+  },
+  {
+   "week": "2026-10-12",
+   "model": "TabPFN-3.5",
+   "n_context": 1609,
+   "n_test": 176,
+   "seconds": 45.9
+  },
+  {
+   "week": "2026-10-12",
+   "model": "Logistic regression",
+   "n_context": 1609,
+   "n_test": 176,
+   "seconds": 0.0
+  },
+  {
+   "week": "2026-10-12",
+   "model": "LightGBM",
+   "n_context": 1609,
+   "n_test": 176,
+   "seconds": 0.3
+  },
+  {
+   "week": "2026-10-19",
+   "model": "TabPFN-3.5",
+   "n_context": 1702,
+   "n_test": 152,
+   "seconds": 50.7
+  },
+  {
+   "week": "2026-10-19",
+   "model": "Logistic regression",
+   "n_context": 1702,
+   "n_test": 152,
+   "seconds": 0.0
+  },
+  {
+   "week": "2026-10-19",
+   "model": "LightGBM",
+   "n_context": 1702,
+   "n_test": 152,
+   "seconds": 0.3
+  },
+  {
+   "week": "2026-10-26",
+   "model": "TabPFN-3.5",
+   "n_context": 1765,
+   "n_test": 150,
+   "seconds": 64.0
+  },
+  {
+   "week": "2026-10-26",
+   "model": "Logistic regression",
+   "n_context": 1765,
+   "n_test": 150,
+   "seconds": 0.1
+  },
+  {
+   "week": "2026-10-26",
+   "model": "LightGBM",
+   "n_context": 1765,
+   "n_test": 150,
    "seconds": 0.5
   },
   {
-   "week": "2026-10-05",
+   "week": "2026-11-02",
    "model": "TabPFN-3.5",
-   "n_context": 1516,
-   "n_test": 156,
-   "seconds": 57.9
+   "n_context": 1836,
+   "n_test": 172,
+   "seconds": 68.3
   },
   {
-   "week": "2026-10-05",
+   "week": "2026-11-02",
    "model": "Logistic regression",
-   "n_context": 1516,
-   "n_test": 156,
+   "n_context": 1836,
+   "n_test": 172,
    "seconds": 0.0
   },
   {
-   "week": "2026-10-05",
+   "week": "2026-11-02",
    "model": "LightGBM",
-   "n_context": 1516,
-   "n_test": 156,
+   "n_context": 1836,
+   "n_test": 172,
+   "seconds": 0.4
+  },
+  {
+   "week": "2026-11-09",
+   "model": "TabPFN-3.5",
+   "n_context": 1943,
+   "n_test": 219,
+   "seconds": 74.4
+  },
+  {
+   "week": "2026-11-09",
+   "model": "Logistic regression",
+   "n_context": 1943,
+   "n_test": 219,
+   "seconds": 0.0
+  },
+  {
+   "week": "2026-11-09",
+   "model": "LightGBM",
+   "n_context": 1943,
+   "n_test": 219,
+   "seconds": 0.3
+  },
+  {
+   "week": "2026-11-16",
+   "model": "TabPFN-3.5",
+   "n_context": 2054,
+   "n_test": 214,
+   "seconds": 77.9
+  },
+  {
+   "week": "2026-11-16",
+   "model": "Logistic regression",
+   "n_context": 2054,
+   "n_test": 214,
+   "seconds": 0.0
+  },
+  {
+   "week": "2026-11-16",
+   "model": "LightGBM",
+   "n_context": 2054,
+   "n_test": 214,
    "seconds": 1.0
   },
   {
-   "week": "2026-10-12",
-   "model": "TabPFN-3.5",
-   "n_context": 1609,
-   "n_test": 176,
-   "seconds": 59.6
-  },
-  {
-   "week": "2026-10-12",
-   "model": "Logistic regression",
-   "n_context": 1609,
-   "n_test": 176,
-   "seconds": 0.0
-  },
-  {
-   "week": "2026-10-12",
-   "model": "LightGBM",
-   "n_context": 1609,
-   "n_test": 176,
-   "seconds": 0.4
-  },
-  {
-   "week": "2026-10-19",
-   "model": "TabPFN-3.5",
-   "n_context": 1702,
-   "n_test": 152,
-   "seconds": 61.1
-  },
-  {
-   "week": "2026-10-19",
-   "model": "Logistic regression",
-   "n_context": 1702,
-   "n_test": 152,
-   "seconds": 0.0
-  },
-  {
-   "week": "2026-10-19",
-   "model": "LightGBM",
-   "n_context": 1702,
-   "n_test": 152,
-   "seconds": 0.3
-  },
-  {
-   "week": "2026-10-26",
-   "model": "TabPFN-3.5",
-   "n_context": 1765,
-   "n_test": 150,
-   "seconds": 63.7
-  },
-  {
-   "week": "2026-10-26",
-   "model": "Logistic regression",
-   "n_context": 1765,
-   "n_test": 150,
-   "seconds": 0.0
-  },
-  {
-   "week": "2026-10-26",
-   "model": "LightGBM",
-   "n_context": 1765,
-   "n_test": 150,
-   "seconds": 0.3
-  },
-  {
-   "week": "2026-11-02",
-   "model": "TabPFN-3.5",
-   "n_context": 1836,
-   "n_test": 172,
-   "seconds": 71.0
-  },
-  {
-   "week": "2026-11-02",
-   "model": "Logistic regression",
-   "n_context": 1836,
-   "n_test": 172,
-   "seconds": 0.1
-  },
-  {
-   "week": "2026-11-02",
-   "model": "LightGBM",
-   "n_context": 1836,
-   "n_test": 172,
-   "seconds": 0.5
-  },
-  {
-   "week": "2026-11-09",
-   "model": "TabPFN-3.5",
-   "n_context": 1943,
-   "n_test": 219,
-   "seconds": 76.9
-  },
-  {
-   "week": "2026-11-09",
-   "model": "Logistic regression",
-   "n_context": 1943,
-   "n_test": 219,
-   "seconds": 0.0
-  },
-  {
-   "week": "2026-11-09",
-   "model": "LightGBM",
-   "n_context": 1943,
-   "n_test": 219,
-   "seconds": 0.4
-  },
-  {
-   "week": "2026-11-16",
-   "model": "TabPFN-3.5",
-   "n_context": 2054,
-   "n_test": 214,
-   "seconds": 75.9
-  },
-  {
-   "week": "2026-11-16",
-   "model": "Logistic regression",
-   "n_context": 2054,
-   "n_test": 214,
-   "seconds": 0.1
-  },
-  {
-   "week": "2026-11-16",
-   "model": "LightGBM",
-   "n_context": 2054,
-   "n_test": 214,
-   "seconds": 0.3
-  },
-  {
    "week": "2026-11-23",
    "model": "TabPFN-3.5",
    "n_context": 2092,
-   "n_test": 198,
-   "seconds": 78.0
+   "n_test": 194,
+   "seconds": 76.0
   },
   {
    "week": "2026-11-23",
    "model": "Logistic regression",
    "n_context": 2092,
-   "n_test": 198,
+   "n_test": 194,
    "seconds": 0.0
   },
   {
    "week": "2026-11-23",
    "model": "LightGBM",
    "n_context": 2092,
-   "n_test": 198,
+   "n_test": 194,
    "seconds": 0.4
   },
   {
    "week": "2026-11-30",
    "model": "TabPFN-3.5",
-   "n_context": 2110,
-   "n_test": 1,
-   "seconds": 71.1
+   "n_context": 2107,
+   "n_test": 39,
+   "seconds": 68.0
   },
   {
    "week": "2026-11-30",
    "model": "Logistic regression",
-   "n_context": 2110,
-   "n_test": 1,
-   "seconds": 0.1
+   "n_context": 2107,
+   "n_test": 39,
+   "seconds": 0.0
   },
   {
    "week": "2026-11-30",
    "model": "LightGBM",
-   "n_context": 2110,
-   "n_test": 1,
+   "n_context": 2107,
+   "n_test": 39,
    "seconds": 0.4
   }
  ]
