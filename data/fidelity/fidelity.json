@@ -1,68 +1,68 @@
 {
  "period": [
   "2026-09-12",
-  "2026-12-01"
+  "2026-12-03"
  ],
- "live_trades": 1195,
- "live_days": 81,
+ "live_trades": 1241,
+ "live_days": 83,
  "vs_paper_twin": {
-  "live_trades_also_taken_by_twin": 0.9757,
+  "live_trades_also_taken_by_twin": 0.9766,
   "same_side": 1.0,
   "same_outcome": 1.0,
-  "same_exit_reason": 0.9717,
-  "n_paired": 1166
+  "same_exit_reason": 0.9719,
+  "n_paired": 1212
  },
  "vs_backtest": {
-  "live_trades_with_backtest_signal": 0.9808,
+  "live_trades_with_backtest_signal": 0.9807,
   "same_side": 1.0,
   "entry_time_diff_s_median": 6.83,
   "entry_time_within_5s": 0.0,
-  "price_diff_c_mean": 2.63,
+  "price_diff_c_mean": 2.7,
   "price_diff_c_median": 1.0,
-  "price_within_1c": 0.4701,
-  "same_outcome_settled": 0.9855,
-  "n_settled": 1172,
-  "n_matched": 1172
+  "price_within_1c": 0.4618,
+  "same_outcome_settled": 0.986,
+  "n_settled": 1211,
+  "n_matched": 1217
  },
  "execution": {
-  "n_with_fills": 989,
+  "n_with_fills": 1001,
   "entry_slippage_c_mean": 0.02,
   "entry_slippage_c_median": 0.0,
-  "entry_slippage_within_1c": 0.8362,
-  "journal_fee_c_per_ct": 1.71,
-  "kalshi_fee_c_per_ct": 1.15
+  "entry_slippage_within_1c": 0.8492,
+  "journal_fee_c_per_ct": 1.73,
+  "kalshi_fee_c_per_ct": 1.17
  },
  "cents_per_contract_same_trades": {
   "backtest (recorded quotes, live exits)": {
-   "n": 1172,
-   "c_per_ct": 2.95,
+   "n": 1217,
+   "c_per_ct": 2.71,
    "ci95": [
-    1.41,
-    4.48
+    1.17,
+    4.21
    ]
   },
   "paper twin (live code, paper fills)": {
-   "n": 1166,
-   "c_per_ct": 0.61,
+   "n": 1212,
+   "c_per_ct": 0.32,
    "ci95": [
-    -1.01,
-    2.15
+    -1.24,
+    1.87
    ]
   },
   "live journal (quoted prices)": {
-   "n": 1172,
-   "c_per_ct": 0.53,
+   "n": 1217,
+   "c_per_ct": 0.24,
    "ci95": [
-    -1.07,
-    2.08
+    -1.35,
+    1.79
    ]
   },
   "live real (Kalshi fills and fees)": {
-   "n": 966,
-   "c_per_ct": 0.66,
+   "n": 978,
+   "c_per_ct": 0.24,
    "ci95": [
-    -1.19,
-    2.54
+    -1.64,
+    2.13
    ]
   }
  }
