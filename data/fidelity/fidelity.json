@@ -3,66 +3,66 @@
   "2026-09-12",
   "2026-12-03"
  ],
- "live_trades": 1241,
+ "live_trades": 1256,
  "live_days": 83,
  "vs_paper_twin": {
-  "live_trades_also_taken_by_twin": 0.9766,
+  "live_trades_also_taken_by_twin": 0.9769,
   "same_side": 1.0,
   "same_outcome": 1.0,
-  "same_exit_reason": 0.9719,
-  "n_paired": 1212
+  "same_exit_reason": 0.9723,
+  "n_paired": 1227
  },
  "vs_backtest": {
-  "live_trades_with_backtest_signal": 0.9807,
+  "live_trades_with_backtest_signal": 0.9809,
   "same_side": 1.0,
   "entry_time_diff_s_median": 6.83,
   "entry_time_within_5s": 0.0,
-  "price_diff_c_mean": 2.7,
+  "price_diff_c_mean": 2.68,
   "price_diff_c_median": 1.0,
-  "price_within_1c": 0.4618,
-  "same_outcome_settled": 0.986,
-  "n_settled": 1211,
-  "n_matched": 1217
+  "price_within_1c": 0.4619,
+  "same_outcome_settled": 0.9862,
+  "n_settled": 1231,
+  "n_matched": 1232
  },
  "execution": {
-  "n_with_fills": 1001,
-  "entry_slippage_c_mean": 0.02,
+  "n_with_fills": 1009,
+  "entry_slippage_c_mean": 0.01,
   "entry_slippage_c_median": 0.0,
-  "entry_slippage_within_1c": 0.8492,
-  "journal_fee_c_per_ct": 1.73,
-  "kalshi_fee_c_per_ct": 1.17
+  "entry_slippage_within_1c": 0.8523,
+  "journal_fee_c_per_ct": 1.72,
+  "kalshi_fee_c_per_ct": 1.16
  },
  "cents_per_contract_same_trades": {
   "backtest (recorded quotes, live exits)": {
-   "n": 1217,
-   "c_per_ct": 2.71,
+   "n": 1232,
+   "c_per_ct": 2.68,
    "ci95": [
-    1.17,
-    4.21
+    1.15,
+    4.18
    ]
   },
   "paper twin (live code, paper fills)": {
-   "n": 1212,
-   "c_per_ct": 0.32,
+   "n": 1227,
+   "c_per_ct": 0.29,
    "ci95": [
-    -1.24,
-    1.87
+    -1.26,
+    1.8
    ]
   },
   "live journal (quoted prices)": {
-   "n": 1217,
-   "c_per_ct": 0.24,
+   "n": 1232,
+   "c_per_ct": 0.21,
    "ci95": [
-    -1.35,
-    1.79
+    -1.36,
+    1.74
    ]
   },
   "live real (Kalshi fills and fees)": {
-   "n": 978,
-   "c_per_ct": 0.24,
+   "n": 987,
+   "c_per_ct": 0.28,
    "ci95": [
-    -1.64,
-    2.13
+    -1.53,
+    2.18
    ]
   }
  }
