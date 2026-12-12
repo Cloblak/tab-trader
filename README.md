@@ -23,9 +23,9 @@ One CPU, no training loop, no hyper-parameter tuning.
 
 Nothing here is a benchmark download. Every row was recorded by my own collectors while the markets traded, and my strategy trades on it with real money.
 
-- **Real.** 245 million rows since 2026-03-21: quotes four times a second, the full order book, spot prices from four exchanges and the settlement index. Kalshi keeps only about two months of history, so most of this exists nowhere else. Since 2026-10-04 the strategy has traded it with real money: 986 trades with real fills and fees.
+- **Real.** 245 million rows since 2026-03-21: quotes four times a second, the full order book, spot prices from four exchanges and the settlement index. Kalshi keeps only about two months of history, so most of this exists nowhere else. Since 2026-10-05 the strategy has traded it with real money: 1008 trades with real fills and fees.
 - **Messy.** Before a collector rewrite on 30 July only 60% of quotes were clean, and 3% of rows showed impossible crossed books (after it: 96% clean, none crossed). In July only 16% of the hourly ladder's recorded quotes matched the exchange's own records. There are outages, stale quotes and a regime change mid-sample. Every price used here is checked against Kalshi's candles.
-- **Small and noisy.** My strategy produced 4,689 usable signals in five months, and only a few hundred per regime. Signals win about 76% of the time and the market price alone already ranks them at AUC 0.731, so there is little left for any model to find.
+- **Small and noisy.** My strategy produced 4,728 usable signals in five months, and only a few hundred per regime. Signals win about 76% of the time and the market price alone already ranks them at AUC 0.732, so there is little left for any model to find.
 - **Honest labels, fast.** Every contract settles at $1 or $0 within 15 minutes, so every prediction is scored against reality, and the market price is a strong baseline to beat.
 
 > [!TIP]
@@ -37,10 +37,10 @@ Nothing here is a benchmark download. Every row was recorded by my own collector
 ## What TabPFN does well here
 
 > [!IMPORTANT]
-> **On 986 real live trades, the ones TabPFN would have kept earned +1.19¢ per contract. The ones it would have skipped earned -0.85¢.** Same signals, same fills, same fees: TabPFN's probability alone separated the trades that paid from the ones that did not.
+> **On 1008 real live trades, the ones TabPFN would have kept earned +1.18¢ per contract. The ones it would have skipped earned -1.09¢.** Same signals, same fills, same fees: TabPFN's probability alone separated the trades that paid from the ones that did not.
 
-- **It ranks my live strategy's signals best.** In a weekly walk-forward (31 weeks, 4,689 signals, each week refit on the previous 12), TabPFN-3.5 separates winners from losers with AUC 0.736, against 0.729 for logistic regression and 0.683 for LightGBM. No tuning.
-- **Its veto works on real fills.** On my 986 actual live trades since 2026-10-04, the trades TabPFN would have kept (473) earned +1.19¢ per contract; the 513 it would have skipped earned -0.85¢. At 15% per trade, $100 ends at $128.27 with its veto against $21.97 as I traded.
+- **It ranks my live strategy's signals best.** In a weekly walk-forward (31 weeks, 4,728 signals, each week refit on the previous 12), TabPFN-3.5 separates winners from losers with AUC 0.736, against 0.729 for logistic regression and 0.683 for LightGBM. No tuning.
+- **Its veto works on real fills.** On my 1008 actual live trades since 2026-10-05, the trades TabPFN would have kept (479) earned +1.18¢ per contract; the 529 it would have skipped earned -1.09¢. At 15% per trade, $100 ends at $124.67 with its veto against $15.32 as I traded.
 
 ![Real fills with and without TabPFN's veto](docs/img/live_fills.png)
 
@@ -48,21 +48,21 @@ Nothing here is a benchmark download. Every row was recorded by my own collector
 
 ## The full walk-forward
 
-Weekly walk-forward on my live strategy's signals, 2026-05-11 to 2026-12-11. Every Monday each model is refit on the previous 12 weeks and takes a signal only if its probability beats the price plus the fee. The rules were fixed before the run ([`PREREG.md`](PREREG.md), amendment 3). $100 to start; each trade stakes 15% of the balance (or half-Kelly), never more than 500 contracts.
+Weekly walk-forward on my live strategy's signals, 2026-05-11 to 2026-12-12. Every Monday each model is refit on the previous 12 weeks and takes a signal only if its probability beats the price plus the fee. The rules were fixed before the run ([`PREREG.md`](PREREG.md), amendment 3). $100 to start; each trade stakes 15% of the balance (or half-Kelly), never more than 500 contracts.
 
 | Trade filter | $100 becomes | Sharpe | Max drawdown | Trades | ¢ per contract [95% range] |
 |---|---|---|---|---|---|
-| Logistic regression, half-Kelly | $25,373.67 | 4.53 | -88.0% | 2723 | +2.31 [+1.02, +3.52] |
-| **TabPFN-3.5**, half-Kelly | $24,275.00 | 4.66 | -87.3% | 2720 | +2.33 [+1.15, +3.46] |
-| My current filter (frozen), flat 15% | $16,338.15 | 4.05 | -88.5% | 2541 | +2.01 [+0.91, +3.12] |
-| Logistic regression, flat 15% | $14,854.43 | 3.88 | -99.3% | 2723 | +2.31 [+1.02, +3.52] |
-| **TabPFN-3.5**, flat 15% | $8,652.91 | 3.6 | -99.4% | 2720 | +2.33 [+1.15, +3.46] |
-| LightGBM, half-Kelly | $246.11 | 2.97 | -99.9% | 3590 | +1.32 [+0.30, +2.43] |
-| LightGBM, flat 15% | $39.09 | 2.7 | -99.9% | 3590 | +1.32 [+0.30, +2.43] |
-| Take every signal, flat 15% | $0.01 | 1.8 | -100.0% | 4689 | +0.84 [-0.12, +1.79] |
+| Logistic regression, half-Kelly | $25,806.26 | 4.53 | -88.0% | 2730 | +2.34 [+1.08, +3.54] |
+| **TabPFN-3.5**, half-Kelly | $25,373.89 | 4.67 | -87.3% | 2740 | +2.39 [+1.25, +3.45] |
+| My current filter (frozen), flat 15% | $16,278.15 | 4.04 | -88.5% | 2555 | +1.99 [+0.86, +3.11] |
+| Logistic regression, flat 15% | $15,324.43 | 3.89 | -99.3% | 2730 | +2.34 [+1.08, +3.54] |
+| **TabPFN-3.5**, flat 15% | $9,697.91 | 3.63 | -99.4% | 2740 | +2.39 [+1.25, +3.45] |
+| LightGBM, half-Kelly | $417.21 | 3.11 | -99.9% | 3608 | +1.37 [+0.33, +2.42] |
+| LightGBM, flat 15% | $64.79 | 2.82 | -99.9% | 3608 | +1.37 [+0.33, +2.42] |
+| Take every signal, flat 15% | $0.01 | 1.78 | -100.0% | 4728 | +0.84 [-0.12, +1.77] |
 
 > [!NOTE]
-> Logistic regression, half-Kelly ends 1.0× higher than TabPFN-3.5 at half-Kelly, but resampling whole days puts that ratio anywhere from **0.62× to 1.4×** (95% range). The two are not distinguishable on this sample.
+> Logistic regression, half-Kelly ends 1.0× higher than TabPFN-3.5 at half-Kelly, but resampling whole days puts that ratio anywhere from **0.63× to 1.4×** (95% range). The two are not distinguishable on this sample.
 
 ![Weekly walk-forward equity curves and monthly results](docs/img/walkforward.png)
 

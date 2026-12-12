@@ -1,68 +1,68 @@
 {
  "period": [
   "2026-09-12",
-  "2026-12-10"
+  "2026-12-12"
  ],
- "live_trades": 1367,
- "live_days": 90,
+ "live_trades": 1391,
+ "live_days": 92,
  "vs_paper_twin": {
-  "live_trades_also_taken_by_twin": 0.9781,
+  "live_trades_also_taken_by_twin": 0.9784,
   "same_side": 1.0,
   "same_outcome": 1.0,
-  "same_exit_reason": 0.9723,
-  "n_paired": 1337
+  "same_exit_reason": 0.9728,
+  "n_paired": 1361
  },
  "vs_backtest": {
-  "live_trades_with_backtest_signal": 0.9802,
+  "live_trades_with_backtest_signal": 0.9806,
   "same_side": 1.0,
-  "entry_time_diff_s_median": 6.83,
+  "entry_time_diff_s_median": 6.84,
   "entry_time_within_5s": 0.0,
-  "price_diff_c_mean": 2.76,
+  "price_diff_c_mean": 2.74,
   "price_diff_c_median": 1.0,
-  "price_within_1c": 0.4545,
-  "same_outcome_settled": 0.9873,
-  "n_settled": 1339,
-  "n_matched": 1340
+  "price_within_1c": 0.4516,
+  "same_outcome_settled": 0.9875,
+  "n_settled": 1359,
+  "n_matched": 1364
  },
  "execution": {
-  "n_with_fills": 1005,
-  "entry_slippage_c_mean": 0.02,
+  "n_with_fills": 1027,
+  "entry_slippage_c_mean": 0.03,
   "entry_slippage_c_median": 0.0,
-  "entry_slippage_within_1c": 0.8935,
+  "entry_slippage_within_1c": 0.8968,
   "journal_fee_c_per_ct": 1.72,
   "kalshi_fee_c_per_ct": 1.16
  },
  "cents_per_contract_same_trades": {
   "backtest (recorded quotes, live exits)": {
-   "n": 1340,
-   "c_per_ct": 2.95,
+   "n": 1364,
+   "c_per_ct": 2.87,
    "ci95": [
-    1.41,
-    4.4
+    1.33,
+    4.35
    ]
   },
   "paper twin (live code, paper fills)": {
-   "n": 1337,
-   "c_per_ct": 0.45,
+   "n": 1361,
+   "c_per_ct": 0.38,
    "ci95": [
-    -1.05,
+    -1.15,
     1.86
    ]
   },
   "live journal (quoted prices)": {
-   "n": 1340,
-   "c_per_ct": 0.34,
+   "n": 1364,
+   "c_per_ct": 0.27,
    "ci95": [
-    -1.19,
-    1.78
+    -1.28,
+    1.79
    ]
   },
   "live real (Kalshi fills and fees)": {
-   "n": 986,
-   "c_per_ct": 0.13,
+   "n": 1008,
+   "c_per_ct": -0.01,
    "ci95": [
-    -1.72,
-    1.95
+    -1.81,
+    1.82
    ]
   }
  }
