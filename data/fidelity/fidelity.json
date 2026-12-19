@@ -3,66 +3,66 @@
   "2026-09-12",
   "2026-12-18"
  ],
- "live_trades": 1491,
+ "live_trades": 1504,
  "live_days": 98,
  "vs_paper_twin": {
-  "live_trades_also_taken_by_twin": 0.9799,
+  "live_trades_also_taken_by_twin": 0.9801,
   "same_side": 1.0,
-  "same_outcome": 1.0,
-  "same_exit_reason": 0.9747,
-  "n_paired": 1461
+  "same_outcome": 0.9993,
+  "same_exit_reason": 0.9742,
+  "n_paired": 1474
  },
  "vs_backtest": {
-  "live_trades_with_backtest_signal": 0.9812,
+  "live_trades_with_backtest_signal": 0.9814,
   "same_side": 1.0,
   "entry_time_diff_s_median": 6.83,
   "entry_time_within_5s": 0.0,
-  "price_diff_c_mean": 2.71,
+  "price_diff_c_mean": 2.72,
   "price_diff_c_median": 1.0,
-  "price_within_1c": 0.447,
-  "same_outcome_settled": 0.9856,
-  "n_settled": 1459,
-  "n_matched": 1463
+  "price_within_1c": 0.4438,
+  "same_outcome_settled": 0.9857,
+  "n_settled": 1472,
+  "n_matched": 1476
  },
  "execution": {
-  "n_with_fills": 1028,
+  "n_with_fills": 1036,
   "entry_slippage_c_mean": 0.04,
   "entry_slippage_c_median": 0.0,
-  "entry_slippage_within_1c": 0.9358,
+  "entry_slippage_within_1c": 0.9382,
   "journal_fee_c_per_ct": 1.73,
-  "kalshi_fee_c_per_ct": 1.17
+  "kalshi_fee_c_per_ct": 1.18
  },
  "cents_per_contract_same_trades": {
   "backtest (recorded quotes, live exits)": {
-   "n": 1463,
-   "c_per_ct": 2.44,
+   "n": 1476,
+   "c_per_ct": 2.47,
    "ci95": [
-    1.03,
-    3.84
+    1.08,
+    3.86
    ]
   },
   "paper twin (live code, paper fills)": {
-   "n": 1461,
-   "c_per_ct": 0.03,
+   "n": 1474,
+   "c_per_ct": -0.01,
    "ci95": [
-    -1.36,
-    1.45
+    -1.41,
+    1.42
    ]
   },
   "live journal (quoted prices)": {
-   "n": 1463,
-   "c_per_ct": -0.07,
+   "n": 1476,
+   "c_per_ct": -0.11,
    "ci95": [
-    -1.47,
-    1.37
+    -1.52,
+    1.34
    ]
   },
   "live real (Kalshi fills and fees)": {
-   "n": 1009,
-   "c_per_ct": -0.33,
+   "n": 1017,
+   "c_per_ct": -0.41,
    "ci95": [
-    -2.13,
-    1.42
+    -2.15,
+    1.38
    ]
   }
  }
