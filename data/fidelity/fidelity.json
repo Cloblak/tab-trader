@@ -25,11 +25,11 @@
   "n_matched": 1591
  },
  "execution": {
-  "n_with_fills": 663,
+  "n_with_fills": 654,
   "entry_slippage_c_mean": 0.02,
   "entry_slippage_c_median": 0.0,
-  "entry_slippage_within_1c": 0.9593,
-  "journal_fee_c_per_ct": 1.72,
+  "entry_slippage_within_1c": 0.9618,
+  "journal_fee_c_per_ct": 1.71,
   "kalshi_fee_c_per_ct": 1.17
  },
  "cents_per_contract_same_trades": {
@@ -58,11 +58,11 @@
    ]
   },
   "live real (Kalshi fills and fees)": {
-   "n": 649,
-   "c_per_ct": 0.01,
+   "n": 640,
+   "c_per_ct": 0.37,
    "ci95": [
-    -2.15,
-    2.06
+    -1.76,
+    2.38
    ]
   }
  }
